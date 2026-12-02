@@ -22,6 +22,3 @@ Pick interests → unified feed (news + picks + social) → search with `/` → 
 - **Performance**: 400 ms debounced search, IntersectionObserver infinite scroll, lazy images, ID de-duplication across pages.
 - **Accessibility**: keyboard-reorder buttons (drag-and-drop alternative), `aria-pressed` toggles, `role=alert` errors, visible focus, reduced-motion support.
 - **Card stripe** colour encodes source: blue news, yellow picks, pink social.
-
-## Not included
-Auth, SSE real-time feed and i18n (optional bonuses).
