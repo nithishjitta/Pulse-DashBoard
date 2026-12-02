@@ -1,0 +1,16 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --bg:#F2F1F6; --card:#FFFFFF; --fg:#17161C; --muted:#625F70; --line:#DEDBE8; --accent:#6C3BFF; --hi:#FF6A3D; --mint:#12B981; }
+.dark { --bg:#111111; --card:#1B1B1D; --fg:#F2F2F3; --muted:#A3A3AB; --line:#2C2C30; --accent:#9A7BFF; --hi:#FF8A5E; --mint:#34D399; }
+body { background:var(--bg); color:var(--fg); font-family:var(--f-body),system-ui,sans-serif; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:radial-gradient(42rem 30rem at 88% -8%,color-mix(in srgb,var(--accent) 30%,transparent),transparent),
+             radial-gradient(34rem 28rem at -6% 65%,color-mix(in srgb,var(--hi) 22%,transparent),transparent);
+  animation:drift 16s ease-in-out infinite alternate; }
+@keyframes drift { to { transform:translate3d(-2%,3%,0) scale(1.07); } }
+.ecg { stroke-dasharray:60; stroke-dashoffset:60; animation:ecg 2.4s linear infinite; }
+@keyframes ecg { to { stroke-dashoffset:-60; } }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation:none !important; transition:none !important; }
+  .ecg { stroke-dasharray:none; stroke-dashoffset:0; }
+}
