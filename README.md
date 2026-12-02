@@ -2,10 +2,6 @@
 
 A responsive dashboard that merges news, movie recommendations and social posts from live APIs into one personalized, reorderable feed.
 
-- **Live demo:** TODO_LIVE_LINK
-- **Demo video:** TODO_VIDEO_LINK
-- **Repository:** https://github.com/nithishjitta/pulse-content-dashboard
-
 ## Tech stack
 Next.js 14 (App Router) · TypeScript · Redux Toolkit · Tailwind CSS · Framer Motion · Vitest + React Testing Library · Playwright
 
